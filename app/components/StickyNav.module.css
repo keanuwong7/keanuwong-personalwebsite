@@ -1,0 +1,59 @@
+.shell {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+  pointer-events: none;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}
+
+.visible {
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.backdrop {
+  width: 100%;
+  border-bottom: 0.25px solid #0891b2;
+  background: rgba(26, 26, 26, 0.92);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 16px 24px;
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.38);
+  font-family: ui-sans-serif, system-ui, -apple-system, "system-ui", "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.link:hover {
+  color: #fff;
+}
+
+.activeLink {
+  color: #5eead4;
+}
+
+.activeLink:hover {
+  color: #99f6e4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell {
+    transition: none;
+  }
+}
